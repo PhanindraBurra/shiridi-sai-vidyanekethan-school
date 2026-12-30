@@ -1,0 +1,13 @@
+# Secrets & local configuration (NEVER commit)
+.env
+.env.local
+.env.*.local
+
+# Local user registration & payment records (contains personal data)
+data/
+
+# Dependencies & logs
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
